@@ -1,0 +1,23 @@
+[[main]]
+    identifier = "fcsfolio"
+    name = "Folio"
+    url = "https://folio.faultycat.com.au"
+[[main]]
+    identifier = "composition"
+    name = "Composition"
+    url = "/composition/"
+
+[[main]]
+    identifier = "aboutfcs"
+    name = "About"
+    url = "/about/"
+
+[[main]]
+    identifier = "postprod"
+    name = "Post-Production"
+    url = "/post-prod/"
+
+[[main]]
+    identifier = "education"
+    name = "Education & Mentoring"
+    url = "/workshops/"

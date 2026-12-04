@@ -1,10 +1,14 @@
 ---
-title: "About Vincent"
+title: "About Vincent and Faulty Cat Studios"
 subtitle: "Composer | Performer | Producer | Academic | Rastabout"
 images:
   - "img/general/about/live_1.jpg"
   - "img/general/ec_portrait_1.png"
   - "img/general/about/live_2.JPG"
+# menus:
+#   main:
+#     identifier: about-vince
+#     name: About
 ---
 
 ## Intro

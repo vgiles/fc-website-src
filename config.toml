@@ -1,192 +1,322 @@
-#base settings
-baseURL = "https://www.faultycat.com.au/"
-languageCode = "en-us"
+## Base URL for the site
+baseURL = 'https://www.faultycat.com.au'
+## Site title
+#title = 'Faulty Cat Studios'
+## Use hugo-brewm theme
+theme = 'hugo-brewm'
+## Enable Git information for pages, (e.g. lastMod date information)
+enableGitInfo = false
+## Convert all URLs to absolute URLs
+canonifyURLs = true
+## Default language for content
+defaultContentLanguage = 'en'
+## Put default language in subdirectory
+defaultContentLanguageInSubdir = false
+## Show placeholder for missing translations
+enableMissingTranslationPlaceholders = false
+## Use sections for main menu
+sectionPagesMenu = 'main'
+## Files to ignore when building site
+ignoreFiles = [ '\.redacted', '\.old','\.bak', '\.tmp', '\.swp', '\.DS_Store']
+## Errors to ignore in logs
+# ignoreLogs = ['err-youtube-remote']
+## Generate a robots.txt
+enableRobotsTXT = true
+[[menu.main]]
+    identifier = "fcsfolio"
+    name = "Folio"
+    url = "https://folio.faultycat.com.au"
+    weight = 5
+[[menu.main]]
+    identifier = "composition"
+    name = "Composition"
+    url = "/composition/"
+    weight = 2
 
-# Navigation links (now uses Hugo's pages)
-
-[[params.header.nav]]
-    name = "Home"
-    url = "/"
-
-[[params.header.nav]]
+[[menu.main]]
+    identifier = "aboutfcs"
     name = "About"
-    url = "/about"  # Links to content/work/_index.md
+    url = "/about/"
+    weight = 1
 
-[[params.header.nav]]
-    name = "Music/Sound"
-    url = "/composition"
+[[menu.main]]
+    identifier = "postprod"
+    name = "Production"
+    url = "/post-prod/"
+    weight = 3
 
-[[params.header.nav]]
-    name = "Mentoring/Education"
-    url = "/workshops"
+[[menu.main]]
+    identifier = "education"
+    name = "Education"
+    url = "/workshops/"
+    weight = 4
 
-[[params.header.nav]]
-    name = "Post-Production"
-    url = "/post-prod"
+[[menu.main]]
+    identifier = "music"
+    name = "Music"
+    url = "https://www.vgiles.net"
+    weight = 6
 
-# [[params.header.nav]]
-#     name = "Portfolio"
-#     url = "/portfolio"
-
-[[params.header.nav]]
-    name = "Publishing"
-    url = "https://www.edition-resonance.xyz"
-
-[[params.header.nav]]
-    name = "Blog"
+[[menu.main]]
+    identifier = "writing"
+    name = "Writing"
     url = "https://www.fcpvg.work"
+    weight = 7
 
-[[params.header.nav]]
-    name = "Contact"
-    url = "/#contact"
+[[menu.footer]]
+    identifier = "email"
+    weight = 1
+    name = "Get in Touch"
+    url = "mailto:hi@faultycat.com.au"
+    pre = "email"
 
+[[menu.footer]]
+    identifier = "insta"
+    weight = 2
+    name = "Instagram"
+    url = "https://instagram.com/composervince"
+    pre = "instagram"
 
-[module]
-    [[module.mounts]]
-        source = "assets"
-        target = "assets"
-    # [[module.mounts]]
-    #     source = "static"
-    #     target = "static"
-
-[params]
-    name = "Faulty Cat Productions || Vincent Giles"
-    description = "Melbourne, Victoria. Exploratory music composition, producuction, sound design, and project management, for games, film, new media, installation, and interactivity."
-    # email = "hi@faultycat.com.au"
-
-
-    [params.header]
-        title = "Faulty Cat Productions"
-        heading = "Vincent Giles"
-        subHeading = "Exploratory Music and Sound Design"
-        webTag = "together we can build lasting sonic experiences"
-        logo = "../logo.svg"
-
-    [params.about]
-        title = "Hello! I'm Vincent."
-        bio = "I build moving, lasting, exploratory sonic experiences."
-        image = "img/general/ec_portrait_2.png"
-        image_width = "300px"
-        blurb = """
-I'm a composer, sound designer, and producer of music, installations, festivals/events, and sound for media. When working with other people, I respond to their needs merging both the technical and creative to create experiences that are lasting and memorable. My clients and creative partners have included Banyule City Council, City of Melbourne, Arts Centre Melbourne, Bio 21 Institute, University of Melbourne, Monash University, Australian Institute of Music and many performers both local and international. I have played in bands around Australia since the mid '00s and collaborated as a performer internationally, and co-founded a small but significant international [experimental music festival](https://web.archive.org/web/20231027011743/https://tilde.net.au/about/).
-"""
-        blurb_style = "border-right: 3px solid #b89c66; padding-right: 1.5rem;" # Custom CSS
-        more_link = "/about"  # URL for the page
-        more_text = "Read about my story so far →"  # Link text
-        more_style = "display: inline-block; margin-top: 1rem; color:rgb(242, 246, 216);"  # Optional    
-
-    [params.about-full]
-        title = "About Vincent & Faulty Cat Productions"
-        bio = '''
-I work with artists, councils, and galleries to create sound that reveals new layers in its medium – whether for concert halls, games, installations, or public spaces. 
-
-With 20 years of experience in exploratory sound practice – from composing concert works (published by Wirripang, Edition Resonance, and Move Records) to producing ambisonic public art and directing Tilde New Music & Sound Art Inc. – I ensure your project thrives by:
-
-- Drawing on years of education and production experience, guiding and collaborating from concept to post-production, with technical rigour and uncompromising creativity.
-- Embracing site specificity and transforming spaces (physical/virtual) through deep understanding of acoustics and conceptual pizzazz.
-- Focusing on understanding or building systems to enable a permaculture-informed approach to iteration, monitoring, and project delivery.
-
-I'd love to hear about _your_ ideas and projects to see what I can do to help.
-'''
-        face_img = "img/giles_promo.jpg"
-
-    [params.contact]
-        title = "Connect with me"
-        email = "hi@faultycat.com.au"
-        instagram_user = "composervince"  # Without @
-        instagram_count = 6            # Posts to show
-
-        [[params.contact.social]]
-            icon = "instagram"  # icon-key (see below)
-            link = "https://instagram.com/composervince"
-            name = "Instagram"  # For alt text
-
-        [[params.contact.social]]
-            icon = "bandcamp"
-            link = "https://vincentgiles.bandcamp.com/"
-            name = "Bandcamp"
-
-        # Optional Instagram Feed
-
-        [params.form]
-            title = "Let's make something together"
-            # Form fields
-            name = "Your Name"
-            email = "Your Email"
-            message = "Tell me about your project"
-            buttonText = "Connect"
-
-    [params.footer]
-        acknowledgement = """
-I live and work on unceded **Wurundjeri Country** in **Pullerbopulloke (Bacchus Marsh)**. I can service the Naarm (Melbourne) areas, and love to collaborate using internet technologies for folks further afield.
-
-As an uninvited guest, I acknowledge the great and ongoing loss of people and knowledge caused by the European colonial project(s).
-"""
-		FOSS1 = "and hosted such that it reduces environmental impact by serving content on-demand."
-		FOSS2 = "As such, users may rarely encounter up to a one-minute delay in access as the servers dynamically power-up for service. The theme is derived from the [hugo artists theme](https://github.com/digitalcraftsman/hugo-artists-theme) with very liberal modification."
-		ABN = "ABN: 91 315 232 577"
+[[menu.footer]]
+    identifier = 'kofi'
+    weight = 3
+    name = "Ko-Fi"
+    url = "https://ko-fi.com/fcp"
+    pre = "buymeacoffee"
 
 
-    [params.services]
-        title = "Services I Offer"
-        # subtitle = "These are my offerings to the world"
+## Front matter field configurations
+[frontmatter]
+    ## Publication date fields
+    date = [':default']
+    ## Expiry date fields
+    expiryDate = ['expiryDate', 'unpublishdate', ':default']
+    ## Last modified date fields
+    lastmod = ['lastmod', ':default'] ## ":fileModTime"
 
-        [[params.services.cards]]
-            title = "Composition, Sound Design, and Production"
-            image = "../img/services/composition.png"  # Path to image
-            description = "I compose original music for instrumentalists and ensembles, games, films. I design sound for installation art, games, film (or suggest something!)"
-            link = "/composition"
-            link_text = "More information & portfolio →"
+## Markup configuration
+[markup]
 
-        [[params.services.cards]]
-            title = "Workshops & Public Speaking" 
-            image = "../img/services/workshop.png"
-            description = "I offer workshops, mentoring, and public engagement such as speaking panels on public art, sound art, contemporary music."
-            link = "/workshops"
-            link_text = "See examples →"
+    ## Table of contents settings
+    [markup.tableOfContents]
+        ## Minimum heading level to include
+        startLevel = 2
+        ## Maximum heading level to include
+        endLevel = 3
+        ## Use ordered list for TOC
+        ordered = false
 
-        [[params.services.cards]]
-            title = "Audio Editing & Post Production"
-            image = "../img/services/consulting.jpg"
-            description = "I offer audio editing (for example, for podcasts) and post-production, including mixing, along with general consulting services in this space." 
-            link = "/post-prod"
-            link_text = "Check it out →"
+    ## Code highlighting settings
+    [markup.highlight]
+        ## Enable code fence highlighting
+        codeFences = true
+        ## Starting line number
+        lineNoStart = 1
+        ## Show line numbers
+        lineNos = false
+        ## Put line numbers in table
+        lineNumbersInTable = true
+        ## Use classes for styling
+        noClasses = false
+        ## Width of tab character
+        tabWidth = 4
 
-    [params.showreel]
-        title = "Portfolio"
-        subtitle = "Exploratory sound and music: installation, media, concert"
-
-        # Choose ONE of these:
-        vimeo_id = ""  # Just the ID from Vimeo URL
-        youtube_id = "" # Just the ID from YouTube URL
-        # OR for custom embed:
-        custom_embed = '''
-<iframe title="showreel" src="https://folio.faultycat.com.au/showreel/index.html" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
-'''
-
-        # SoundCloud section
-        # soundcloud_playlist = "1383778492"  # Playlist ID from URL
-        # soundcloud_color = "e0982c"         # Matches your accent color
+    ## Goldmark markdown processor settings
+    [markup.goldmark]
+        [markup.goldmark.renderer]
+            ## Allow HTML in markdown
+            unsafe = true
+        [markup.goldmark.extensions]
+            [markup.goldmark.extensions.passthrough]
+                enable = true
+                [markup.goldmark.extensions.passthrough.delimiters]
+                    block = [['\[', '\]'], ['$$', '$$'], ['\begin{equation}', '\end{equation}'], ['\begin{align}', '\end{align}']]
+                    inline = [['\(', '\)'], ['$', '$'] ]
 
 [outputs]
-    home = ["HTML", "RSS"]
-    page = ["HTML"]  # Force only HTML for pages
-    section = ["HTML"] # Disable XML for sections
-    taxonomy = ["HTML"]
-    term = ["HTML"]
+    home = ['html', 'rss', 'json']
 
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderHooks]
-      [markup.goldmark.renderHooks.link]
-        enableDefault = true
-    [markup.goldmark.renderer]
-        unsafe = true
-        hardWraps = false
+## Sitemap configuration
+[sitemap]
+    ## Change frequency setting (will affect posts listings layout): 'always', 'hourly', 'daily', 'weekly', 'monthly', 'yearly', 'never'
+    # changeFreq = 'monthly'
+    ## Disable sitemap generation
+    # disable = false
+    ## Output filename
+    # filename = 'sitemap.xml'
+    ## Priority setting
+    # priority = -1
 
-[params.testimonials]
-  title = "Testimonials & Reviews"
-  subtitle = "What people think of my work."
+## RSS configuration
+[services.rss]
+    ## Limit RSS item
+    limit = -1
 
-[markup.goldmark.parser]
-    wrapStandAloneImageWithinParagraph = false
+## Taxonomy configuration
+[taxonomies]
+    ## Category taxonomy
+    category = "categories"
+    ## Tag taxonomy
+    tag = "tags"
+    ## Series taxonomy
+    series = "series"
+    ## Stage taxonomy
+    stage = "stage"
+    ## Author taxonomy
+    author = "author"
+
+## Site parameters
+[params]
+    ## Site title
+    title = "Faulty Cat Studios"
+    ## Site description
+    description = "TTRPGs in Melbourne, Victoria. Exploratory music composition, producuction, sound design, and project management, for games, film, new media, installation, and interactivity."
+    ## Copyright notice
+    copyright = "Copyleft 2026 &copy; Faulty Cat Studios"
+    ## Hide "powered by hugo" on colophon
+    # HideHugoCredit = true
+    ## Enable extended metadata (social cards)
+    extMeta = false
+    ## Enable coffee metric
+    coffeeStat = false
+    ## Default social card image, recommended resolution: 1200 x 630px
+    # images = "example.com/img/social-share.jpg"
+    ## Do not block AI user agent for robot.txt
+    AllowAIRobots = false
+    ## or BearMode--Minimize clutter for small site; Disable breadcrumbs menu, share button, related posts, colophon and redaction history.
+    ZenMode = true
+    ## Disable Black background on main-footer
+    DisableFootBar = false
+    ## Merge site license, footer menu and coffee stat
+    unifiedFooter = true
+
+    [params.style.light]
+    ac = '#fcd479'  # Light mode accent color
+    bg = '#eee'
+    fg = '#111'
+
+    [params.style.dark]
+    ac = '#f1a900'  # Dark mode accent color
+    bg = '#000'
+    fg = '#ffffff' 
+    ## Author information
+    [params.author]
+        ## site author's name
+        name = 'Vincent Giles'
+        ## Author's email (will be used for RSS feed)
+        email = 'hi@faultycat.com.au'
+        ## Co-authors information (optional)
+        #coauthor = [
+            #{name = "A.N. Other", bio = "This quick paragraph is written in site configuration (hugo.toml). Therefore, no markdown support. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."}
+        
+
+    ## Comments configuration
+    [params.comments]
+        ## Disable comments (disable fediverse comments)
+        disabled = true
+        ## Comment platform selection, currently only 'fediverse' is supported, further options to be determined
+        # platform = 'fediverse'
+
+    ## Fediverse integration settings
+    [params.fediverse]
+        ## Fediverse instance URL
+        # instance = 'example.com'
+        ## Fediverse username
+        # username = 'username'
+
+    ## Giscus integration settings
+    # [params.giscus]
+    #     repo = "foxihd/hugo-brewm"
+    #     repoID = "R_kgDONwvqMA"
+    #     category = "Articles"
+    #     categoryID = "DIC_kwDONwvqMM4CnXDQ"
+
+    ## Logo configuration
+    [params.logo]
+        ## Light mode logo mark
+        logoMark = 'fclogo-2026af.svg'
+        ## Dark mode logo mark
+        logoMarkDark = 'fclogo-2026af.svg'
+        ## Enable logo type
+        logoType = true
+
+    ## Feed display settings
+    [params.feed]
+        ## Enable flowlines
+        flowlines = true
+        ## Limit number of flowlines
+        flowlinesLimit = 21
+
+    ## Home page display settings
+    [params.home]
+        ## Enable slide has-crsl
+        disableSlide = false
+        ## Enable taxonomy listing has-crsl
+        disableListing = true
+        ## Select taxonomy listing to be featured
+        featuredListing = ['categories', 'series']
+
+    ## Post display settings
+    [params.posts]
+        ## Enable text justification
+        justifying = false
+        ## Disable paragraph indentation
+        noIndent = false
+        ## Use sans-serif fonts as default
+        sfdefault = false
+        ## Show colophon section (including QR code)
+        colophon = false
+        ## disable redaction history
+        disableHistory = false
+        ## Show related content
+        related = true
+        ## override maximum series/related post count
+        # RelatedLimit = 5
+        ## Show share buttons
+        share = true
+
+    ## Search configuration
+    [params.search]
+        ## Enable search functionality, please index your site first
+        enable = false
+        ## Use pagefind search when javascript enabled, currently only 'pagefind' is supported, further options to be determined
+        pagefind = true
+        ## fallback searchbox when javascript disabled, currently the options limited to 'mojeek', otherwise duckduckgo will be used
+        # fallback = 'mojeek'
+
+    ## Typography settings
+    [params.typeface]
+        ## Use web safe fonts (will overide font selection below)
+        webSafe = false
+        ## Serif font selection
+        roman = 'crimson'
+        ## Sans-serif font selection
+        sans = 'inter'
+        ## use typeface stored in local server (pleaase download font's uri first)
+        localHost = false
+
+    ## Extended Metadata and  Social card configuration
+    [params.socialCard]
+        ## Enable twitter and opengraph social cards (same .params.extMeta setting)
+        enable = false
+        ## Default social card image
+        images = "https://repository-images.githubusercontent.com/923527728/46a32a19-69ac-45b3-91a4-c4d299fb234b" ## recommended resolution: 1200 x 630px
+
+        ## Enable Twitter cards
+        # twitter = true
+        ## Twitter creator handle
+        # twitterCreator = "@username"
+        ## Twitter site handle
+        # twitterSite = "@username"
+
+        ## Enable OpenGraph
+        # opengraph = true
+        ## Facebook App ID
+        # facebookAppID = "123456789"
+        ## Facebook Admin ID
+        # facebookAdmin = "USER_ID"
+
+        ## Schema.org (only meta, not fully supported)
+        # schema = true
+        ## JsonLD (cannot validate permalink)
+        # jsonLD = true
