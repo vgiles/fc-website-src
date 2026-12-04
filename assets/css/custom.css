@@ -6,3 +6,17 @@
 .dark #logotype__text { /* Or the class name corresponding to dark mode */
     stroke: #f18100 !important; /* Your desired dark mode color */
 }
+
+.hero {
+    align-items: flex-start;
+}
+
+.hero__image {
+    height: clamp(250px, 35vh, 600px);
+    max-height: 90vh;
+}
+
+.hero__image img {
+    height: 100%;
+    object-fit: cover;
+}

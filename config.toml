@@ -27,29 +27,35 @@ enableRobotsTXT = true
     name = "Folio"
     url = "https://folio.faultycat.com.au"
     weight = 5
-[[menu.main]]
-    identifier = "composition"
-    name = "Composition"
-    url = "/composition/"
-    weight = 2
+
+# [[menu.main]]
+#     identifier = "aboutfcs"
+#     name = "About"
+#     url = "/about/"
+#     weight = 1
 
 [[menu.main]]
-    identifier = "aboutfcs"
-    name = "About"
-    url = "/about/"
-    weight = 1
-
-[[menu.main]]
-    identifier = "postprod"
-    name = "Production"
-    url = "/post-prod/"
+    identifier = "services"
+    name = "Services"
     weight = 3
 
-[[menu.main]]
-    identifier = "education"
-    name = "Education"
-    url = "/workshops/"
-    weight = 4
+    [[menu.main]]
+        identifier = "post-prod"
+        name = "Production"
+        pageRef = "/production/"
+        parent = "services"
+
+    [[menu.main]]
+        identifier = "education"
+        name = "Education"
+        url = "/workshops/"
+        parent = "services"
+
+    [[menu.main]]
+        identifier = "composition"
+        name = "Composition"
+        url = "/composition/"
+        parent = "services"
 
 [[menu.main]]
     identifier = "music"
@@ -62,6 +68,13 @@ enableRobotsTXT = true
     name = "Writing"
     url = "https://www.fcpvg.work"
     weight = 7
+
+[[menu.main]]
+    identifier = "games"
+    name = "Tabletop"
+    url = "https://fcp.itch.io/"
+    weight = 8
+    
 
 [[menu.footer]]
     identifier = "email"
@@ -259,7 +272,7 @@ enableRobotsTXT = true
     ## Post display settings
     [params.posts]
         ## Enable text justification
-        justifying = false
+        justifying = true
         ## Disable paragraph indentation
         noIndent = false
         ## Use sans-serif fonts as default
@@ -273,7 +286,7 @@ enableRobotsTXT = true
         ## override maximum series/related post count
         # RelatedLimit = 5
         ## Show share buttons
-        share = true
+        share = false
 
     ## Search configuration
     [params.search]
