@@ -1,0 +1,11 @@
+{{ define "top" }}
+  {{ with .Params.image }}
+    {{ partial "bundles/leaf.html" (dict "page" $ "src" . "alt" $.Title) }}
+  {{ end }}
+{{ end }}
+
+{{ define "main" }}
+  <article id="main-article" class="pagewidth">
+    {{ .Content }}
+  </article>
+{{ end }}

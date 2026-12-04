@@ -15,7 +15,7 @@ defaultContentLanguageInSubdir = false
 ## Show placeholder for missing translations
 enableMissingTranslationPlaceholders = false
 ## Use sections for main menu
-sectionPagesMenu = 'main'
+#sectionPagesMenu = 'main'
 ## Files to ignore when building site
 ignoreFiles = [ '\.redacted', '\.old','\.bak', '\.tmp', '\.swp', '\.DS_Store']
 ## Errors to ignore in logs
@@ -247,9 +247,9 @@ enableRobotsTXT = true
     ## Logo configuration
     [params.logo]
         ## Light mode logo mark
-        logoMark = 'fclogo-2026af.svg'
+        logoMark = '../fclogo-2026af.svg'
         ## Dark mode logo mark
-        logoMarkDark = 'fclogo-2026af.svg'
+        logoMarkDark = '../fclogo-2026af.svg'
         ## Enable logo type
         logoType = true
 
