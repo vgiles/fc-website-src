@@ -38,4 +38,5 @@ hugo version
 cd "$ORIGINAL_DIR"
 
 # Now you can add your Hugo build commands here
-hugo --logLevel info
+hugo mod clean
+hugo --gc --minify --ignoreCache --cleanDestinationDir --logLevel info
