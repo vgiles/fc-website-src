@@ -4,7 +4,7 @@ cover: 'fclogo-2026af.svg'
 
 ## About
 
-*Faulty Cat Studios* (formerly Faulty Cat Productions) represents everything that I do, and have done, as a central hub for my work. It ackonwledges that this is dynamic, changing and developing over time. My work in music explores the fragile boundaries of perception and the beauty of instability. As a producer and in audio, I aim to create something that is rough and human-made as a form of resistance against the paradigm of perfection that has been strived for since the 1940s. To me, all the little imperfections (and emergent details) make something worth listening to on repeat, and I love listening to music like that.
+*Faulty Cat Studios* (formerly Faulty Cat Productions) represents everything that I do, and have done, as a central hub for my work. It ackonwledges that this is dynamic, changing and developing over time. My work in music explores the fragile boundaries of perception and the beauty of instability. As a producer and in audio, I aim to create something that is rough and human-made as a form of resistance against the paradigm of perfection that has been strived for since the 1940s. To me, all the little imperfections (and emergent details) make something worth listening to, playing, watching, or doing, on repeat, and I love activities that reward multiple experiencings.
 
 #### My Work and Ethos
 

@@ -26,7 +26,7 @@ enableRobotsTXT = true
     identifier = "fcsfolio"
     name = "Folio"
     url = "https://folio.faultycat.com.au"
-    weight = 5
+    weight = 1
 
 # [[menu.main]]
 #     identifier = "aboutfcs"
@@ -34,47 +34,53 @@ enableRobotsTXT = true
 #     url = "/about/"
 #     weight = 1
 
-[[menu.main]]
-    identifier = "services"
-    name = "Services"
-    weight = 3
+# [[menu.main]]
+#     identifier = "services"
+#     name = "Services"
+#     weight = 3
 
-    [[menu.main]]
-        identifier = "post-prod"
-        name = "Production"
-        pageRef = "/production/"
-        parent = "services"
+#     [[menu.main]]
+#         identifier = "post-prod"
+#         name = "Production"
+#         pageRef = "/production/"
+#         parent = "services"
 
-    [[menu.main]]
-        identifier = "education"
-        name = "Education"
-        url = "/workshops/"
-        parent = "services"
+#     [[menu.main]]
+#         identifier = "education"
+#         name = "Education"
+#         url = "/workshops/"
+#         parent = "services"
 
-    [[menu.main]]
-        identifier = "composition"
-        name = "Composition"
-        url = "/composition/"
-        parent = "services"
+#     [[menu.main]]
+#         identifier = "composition"
+#         name = "Composition"
+#         url = "/composition/"
+#         parent = "services"
 
 [[menu.main]]
     identifier = "music"
     name = "Music"
     url = "https://www.vgiles.net"
-    weight = 6
+    weight = 2
 
 [[menu.main]]
     identifier = "writing"
     name = "Writing"
     url = "https://www.fcpvg.work"
-    weight = 7
+    weight = 3
 
 [[menu.main]]
     identifier = "games"
     name = "Tabletop"
     url = "https://fcp.itch.io/"
-    weight = 8
+    weight = 4
     
+
+[[menu.main]]
+    identifier = "filtered-noise"
+    name = "Filtered Noise"
+    url = "https://fn.faultycat.com.au"
+    weight = 5
 
 [[menu.footer]]
     identifier = "email"
