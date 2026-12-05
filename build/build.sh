@@ -13,7 +13,7 @@ ORIGINAL_DIR="$PWD"
 # npm install --verbose
 
 # Install specific version of Hugo
-HUGO_VERSION="0.147.3"  # Change this to your required version
+HUGO_VERSION="0.168.0"  # Change this to your required version
 echo "Installing Hugo ${HUGO_VERSION}..."
 
 # Create directory for Hugo download and installation
