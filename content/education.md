@@ -3,6 +3,8 @@ type: slide
 title: "Education"
 cover: "../img/general/about/live_2.JPG"
 weight: 5
+params:
+    headless: true
 ---
 I've spent the greater part of my life in the arts and in education, and I would like to help build your capacity through leadership. I can run workshops, deliver professional development, run a masterclass, and even offer some bespoke one-on-one coaching. As one mentee stated “you’re doing the intricate groundwork that I can then actualise with clarity and confidence”, and as a higher ed student commented “it’s nice to be able to learn this stuff from somebody who has actually done it.”
 

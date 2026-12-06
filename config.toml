@@ -197,7 +197,7 @@ enableRobotsTXT = true
     ## Enable extended metadata (social cards)
     extMeta = false
     ## Enable coffee metric
-    coffeeStat = false
+    coffeeStat = true
     ## Default social card image, recommended resolution: 1200 x 630px
     # images = "example.com/img/social-share.jpg"
     ## Do not block AI user agent for robot.txt

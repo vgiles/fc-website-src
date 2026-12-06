@@ -3,6 +3,8 @@ type: slide
 title: "TTRPGs"
 cover: "../images/gm.jpg"
 weight: 4
+params:
+    headless: true
 ---
 I'll run role playing games for you and your friends, or your business, or, I dunno, your enemies? Whoever you want to play with, I bring a lifetime of experience as a creative and performer, and half a lifetime as an educator, so communication and engagement are second nature to me. I discovered these games later in life and I think the experience I've had doing music and higher education gives me a very different perspective than had I started these games as a child or teenager. So make of that what you will.
 

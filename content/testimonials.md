@@ -3,6 +3,8 @@ type: slide
 title: "Testimonials"
 # cover: '/images/flow-line-1.svg'
 weight: 2
+params:
+    headless: true
 ---
 #### Jasmine Powell
 ***Artistic Director, Silent Revolution***
